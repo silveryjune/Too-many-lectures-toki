@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35962651/README.md)
 # Too Many Lectures-Toki (TML) 사용법
 
 만든 사람: **SilveryJune**
